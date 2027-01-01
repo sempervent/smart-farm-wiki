@@ -1,6 +1,11 @@
-# LLM Wiki Template
+# Smart Farm Wiki — operator handbook
 
-This site is the **operator handbook** for the template: architecture, workflows, conventions, and publishing. Domain knowledge lives in the `wiki/` directory (Obsidian-friendly markdown), not in these docs.
+This directory (`docs/`) is the **operator handbook**: architecture, workflows, conventions, validation, and publishing. It is **not** part of the public MkDocs site—[`mkdocs.yml`](../mkdocs.yml) sets `docs_dir: wiki`, so **domain knowledge** is authored under `wiki/` and built to GitHub Pages; read this handbook **in the repository** (or on GitHub’s file browser).
+
+| You want… | Open |
+|-----------|------|
+| **Farm / ops / DR / research** (published wiki) | [`wiki/index.md`](../wiki/index.md) or [`Reader entry points`](../wiki/topics/reader-entry-points-smart-farm-wiki.md) |
+| **How to ingest, validate, and publish** (this handbook) | Sections below |
 
 **Start here**
 

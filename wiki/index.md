@@ -4,12 +4,15 @@ First-stop navigation for humans and agents. Every **intentional** wiki page sho
 
 ## Overview
 
+- [**Reader entry points — Smart Farm Wiki**](topics/reader-entry-points-smart-farm-wiki.md) — **Operations · infrastructure · incident recovery · research · decisions** (≤2 hops to canonical pages); separates **published wiki** from **`docs/` handbook**.
+
 **Reader lanes** (canonical-first; the sections below are **catalogs**, not reading order):
 
 - **East Tennessee package** — [Start here — Smart Farm Wiki](topics/start-here-smart-farm-wiki.md) → [East Tennessee two-site farm business plan (package)](business-plan/east-tennessee-two-site-farm-business-plan.md) → [Two-site smart farm operations](topics/two-site-smart-farm-operations.md).
 - **Platform / DR / standards** — [Platform doctrine package — homelab / farm edge](topics/platform-doctrine-package-homelab-farm-edge.md) · [Backup and disaster recovery — doctrine hub](topics/backup-disaster-recovery-doctrine-hub.md) · [Operational standards — farm and homelab platform](topics/operational-standards-farm-homelab-platform.md).
 - **Evidence & source-notes** — [Evidence grade and canonical authority](concepts/evidence-grade-and-canonical-authority.md) · [Source-note abstract and evidence pattern](concepts/source-note-abstract-and-evidence-pattern.md) · cluster indexes under [Source notes](#source-notes) (e.g. [Authoritative execution evidence cluster — East Tennessee](source-notes/authoritative-execution-evidence-cluster-east-tennessee.md)). **Operator contract** (ingest activation, Evidence summaries, structural vs integration checks): [`AGENTS.md`](../AGENTS.md).
 
+- [Reader entry points — Smart Farm Wiki](topics/reader-entry-points-smart-farm-wiki.md) — **Job lanes**: operations, infrastructure, incident recovery, research, decisions; handbook vs published wiki.
 - [Start here — Smart Farm Wiki](topics/start-here-smart-farm-wiki.md) — **Onboarding**: fast paths to business plan, two-site ops, glossary, hubs.
 - [How to read this wiki](topics/how-to-read-this-wiki.md) — Layers, page types, vocabulary shortcuts, catalog vs log.
 - [Smart Farm Wiki glossary (hub)](glossary/smart-farm-wiki-glossary.md) — **Definition-first** index (two-site, gates, SoR, off-grid, platform, labor).
@@ -17,6 +20,7 @@ First-stop navigation for humans and agents. Every **intentional** wiki page sho
 - [Usability and navigation audit — 2026-04-18](analyses/usability-and-navigation-audit-2026-04-18.md) — Reader friction, index noise, hub strength, source-note usability; pairs with structural audits.
 - [Tennessee two-site — evidence hardening audit (2026-04)](analyses/evidence-hardening-audit-east-tennessee-two-site-2026-04.md) — Evidence-rich pass record: desk portals, infra ingests, observability; gaps and canonical updates.
 - [Raw corpus vs wiki synthesis — evidence surfacing audit (2026)](analyses/raw-corpus-evidence-surfacing-audit-2026.md) — Where **`raw/processed/`** depth exceeds visible routing; Evidence summaries + activation priorities.
+- [Inbox source-notes — summaries (2026-04)](analyses/inbox-source-notes-summary-2026-04.md) — One-page routing surface for the April 2026 inbox ingestion wave (what each batch covers; where it matters).
 - [Package artifact backlog — canonical East Tennessee packages](analyses/package-artifact-backlog-canonical-packages-east-tennessee.md) — Ranked **artifact** gaps (matrices, standards, runbooks, checklists) + **Evidence summary** queue for remaining clusters.
 - [Repository analysis](analyses/repository-analysis.md) — This repo’s layout, tooling, CI, corpus scale, and design tradeoffs (meta; complements `docs/`).
 - [Domain content overview](analyses/domain-content-overview.md) — What this wiki is *about*: land, connectivity, power, data, business, and time/PNT strands.
@@ -243,6 +247,8 @@ Stable **named** subjects—products, **modeled sites**, **infrastructure system
 
 ## Source notes
 
+- [Composting — inbox batch (PDFs, infographic, articles) (2026-04-26)](source-notes/composting-inbox-batch-2026-04-26.md) — UT Extension PB1787 + DIY bin PDF (with extracts), plus infographic/article captures and flowchart image.
+- [Tennessee farm business compliance — inbox batch (IRS EIN, SOS forms, BOI, labor) (2026-04-21)](source-notes/tennessee-farm-business-compliance-inbox-batch-2026-04-21.md) — Supporting captures for the compliance “business shell” (prefer the official-layer cluster as canonical router).
 - [SX1302 gateway — Waveshare HAT captures and Lora-net sx1302_hal (inbox batch 2026-04-20)](source-notes/sx1302-waveshare-hat-and-lora-net-sx1302-hal-inbox-2026-04-20.md) — Upstream **HAL/packet forwarder** readme; **Waveshare** EU868 **Pi HAT** wiki + product page; **ingest descriptions** per `raw/` path.
 - [American ginseng — PDF-heavy inbox batch (site tools, pathology) 2026-04-20](source-notes/american-ginseng-pdf-heavy-inbox-batch-2026-04-20.md) — Cornell/Mid-Atlantic **site matrices**, Beyfuss **test plots**, **VCE 354-312**, MTSU pathology deck + fungicide tables, **UT PB1799** hardwood site prep.
 - [American ginseng — seed and forest culture sources (inbox batch 2026-04-19)](source-notes/american-ginseng-seed-forest-culture-sources-inbox-batch-2026-04-19.md) — **TDEC** ginseng program + **MTSU/TSU/UT** wild-simulated PDF; **VCE 354-313**; UT Crops soil note; Smart Yards profile; dealer list PDF (**PII in raw**).
@@ -508,6 +514,7 @@ Stable **named** subjects—products, **modeled sites**, **infrastructure system
 - [Structural debt audit — wiki IA and operational maturity](analyses/structural-debt-audit-wiki-ia-and-operational-maturity.md) — Sprawl diagnosis, `page_subtype` / `operational_maturity` policy, navigation mitigations; complements structural audits.
 - [Execution readiness gap audit — East Tennessee operational knowledge](analyses/execution-readiness-gap-audit-east-tennessee-operational-knowledge.md) — **Execution hardening**: missing site-evidence, weak entities, mixed-authority clusters, canonical routing recommendations.
 - [Ingest visibility gap — authoritative evidence vs published wiki (East Tennessee)](analyses/ingest-visibility-gap-authoritative-evidence-east-tennessee.md) — **IA / ingest workflow**: why authoritative `raw/` + source-notes felt quiet in the published wiki; routing fixes.
+- [Static build — privacy and disclosure audit (2027-01)](analyses/static-build-privacy-disclosure-audit-2027-01.md) — **Publish boundary**: `wiki/` vs `docs/` handbook; secret/IP scan; no new private fields in wave pass.
 - [Source gap audit — backup/DR vs sub-GHz Wi‑Fi (homelab + farm)](analyses/source-gap-audit-backup-dr-and-subghz-wifi-2026-04-18.md) — Evidence map for farmOS/homelab backup vs HaLow how-to; remaining gaps called out.
 - [Backup and disaster recovery package — smart farm stack](analyses/backup-and-disaster-recovery-package-smart-farm-stack.md) — **DR spine**: scope table, read order, farmOS/PostgreSQL, k3s/etcd, Longhorn, Rancher, secrets, edge; backup vs sync; app-aware vs volume; restore-tested emphasis.
 - [Disaster recovery decision rules — farm edge stack](analyses/disaster-recovery-decision-rules-farm-edge-stack.md) — Failure classes, restore order, rebuild vs restore; ties to validation / Phase 0–1.

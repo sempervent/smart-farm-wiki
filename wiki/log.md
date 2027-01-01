@@ -1061,3 +1061,31 @@ Append-only chronological record. New entries go at the **bottom**. Heading form
 
 - **`AGENTS.md`**: Ingest workflow now states explicitly that any `source_ids` entry ending in `.pdf` requires a **markdown** link in the **body** to `{stem}-extracted.md` (CI via `pytest tests/test_validate_raw_pdf_links.py` / `scripts/validate_raw_pdf_links.py`); updated agent checklist, definition-of-done ingest row, and scripts table for `validate_raw_pdf_links.py`.
 - **Context**: avoids deploy failures like missing extract links on [`tennessee-farm-business-compliance-official-layer-cluster-2026-04-22.md`](source-notes/tennessee-farm-business-compliance-official-layer-cluster-2026-04-22.md).
+
+---
+
+## [2026-04-26] ingest | Inbox source-notes summaries (April 2026 routing surface)
+
+- **New analysis**: [`analyses/inbox-source-notes-summary-2026-04.md`](analyses/inbox-source-notes-summary-2026-04.md) — one-page summaries for the inbox-oriented source-notes (LoRaWAN/WAN/power, platform/backup/observability, TN execution evidence, ginseng, pigs, farmOS).
+- **Index routing**: added the new analysis to [`index.md`](index.md) Overview list.
+- Note: this is a **wiki-layer visibility** improvement; it does not modify any `raw/` sources.
+
+---
+
+## [2026-04-26] ingest | Raw inbox processing — composting + TN compliance mini-batches
+
+- **Moved and normalized** `raw/inbox/*` (local, gitignored) → stable `raw/processed/2026/*-inbox-YYYY-MM-DD.*` kebab-case names.
+- **Created PDF extracts**: `building-your-own-composting-bin-inbox-2026-04-26-extracted.md`, `ut-extension-pb1787-inbox-2026-04-26-extracted.md`.
+- **New source-notes**:
+  - [`source-notes/composting-inbox-batch-2026-04-26.md`](source-notes/composting-inbox-batch-2026-04-26.md)
+  - [`source-notes/tennessee-farm-business-compliance-inbox-batch-2026-04-21.md`](source-notes/tennessee-farm-business-compliance-inbox-batch-2026-04-21.md) (routed as **supporting**; canonical router remains the official-layer cluster).
+- **Routing updates**: linked the new compliance batch from [`tennessee-farm-business-compliance-official-layer-cluster-2026-04-22.md`](source-notes/tennessee-farm-business-compliance-official-layer-cluster-2026-04-22.md) and updated [`analyses/inbox-source-notes-summary-2026-04.md`](analyses/inbox-source-notes-summary-2026-04.md).
+
+---
+
+## [2027-01-01] refactor | Reader entry points + handbook boundary + publish privacy audit (wave 2)
+
+- **New topic**: [`topics/reader-entry-points-smart-farm-wiki.md`](topics/reader-entry-points-smart-farm-wiki.md) — lanes for **operations**, **infrastructure**, **incident recovery** (top-3 **recover/backup** guides), **research**, **decisions**; ≤2-hop canonical routing; links **`docs/`** handbook as non-published.
+- **New meta audit**: [`analyses/static-build-privacy-disclosure-audit-2027-01.md`](analyses/static-build-privacy-disclosure-audit-2027-01.md) — static build disclosure checklist; **no new** private fields.
+- **Handbook**: [`docs/index.md`](../docs/index.md) — explicit **wiki vs docs** split for Smart Farm Wiki.
+- **Routing**: [`index.md`](index.md), [`overview.md`](overview.md), [`start-here-smart-farm-wiki.md`](topics/start-here-smart-farm-wiki.md), [`wiki-navigation-and-structural-hubs.md`](topics/wiki-navigation-and-structural-hubs.md).

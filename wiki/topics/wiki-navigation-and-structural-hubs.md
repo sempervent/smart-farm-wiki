@@ -59,6 +59,7 @@ tags:
 
 | Page | Use when |
 |------|----------|
+| [`Reader entry points — Smart Farm Wiki`](reader-entry-points-smart-farm-wiki.md) | **Job lanes**: operations, infra, incident recovery, research, decisions; handbook vs published wiki |
 | [`Start here — Smart Farm Wiki`](start-here-smart-farm-wiki.md) | **First visit**—fast paths without reading analyses |
 | [`How to read this wiki`](how-to-read-this-wiki.md) | **Layers**, page types, how to use the catalog |
 | [`Smart Farm Wiki glossary (hub)`](../glossary/smart-farm-wiki-glossary.md) | **Vocabulary** (gates, SoR, two-site, off-grid, platform) |
