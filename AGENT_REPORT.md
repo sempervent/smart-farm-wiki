@@ -41,4 +41,4 @@ uv run mkdocs build --strict
 
 ## PR
 
-Created from branch `docs-portfolio-wave2-2027` (URL filled after `gh pr create`).
+https://github.com/sempervent/smart-farm-wiki/pull/1
