@@ -40,4 +40,4 @@ confidence: high
 
 ## Verdict
 
-**Pass for publish** under current policy: no new private fields added in this wave; canonical DR/ops sources **preserved** via links only. Re-run this checklist when ingesting **operator** or **tenant** material.
+**Pass for publish** under current policy: no new private fields added; canonical DR/ops sources **preserved** via links only. Re-run this checklist when ingesting **operator** or **tenant** material.

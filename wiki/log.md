@@ -1089,3 +1089,10 @@ Append-only chronological record. New entries go at the **bottom**. Heading form
 - **New meta audit**: [`analyses/static-build-privacy-disclosure-audit-2027-01.md`](analyses/static-build-privacy-disclosure-audit-2027-01.md) — static build disclosure checklist; **no new** private fields.
 - **Handbook**: [`docs/index.md`](../docs/index.md) — explicit **wiki vs docs** split for Smart Farm Wiki.
 - **Routing**: [`index.md`](index.md), [`overview.md`](overview.md), [`start-here-smart-farm-wiki.md`](topics/start-here-smart-farm-wiki.md), [`wiki-navigation-and-structural-hubs.md`](topics/wiki-navigation-and-structural-hubs.md).
+
+---
+
+## [2027-01-01] lint | Public copy: drop process report and rewrite index blurb
+
+- Removed repository-root process report from the published branch; wiki routing unchanged.
+- Rewrote [`index.md`](index.md) and [`analyses/static-build-privacy-disclosure-audit-2027-01.md`](analyses/static-build-privacy-disclosure-audit-2027-01.md) so public blurbs describe the publish boundary without internal process labels.
