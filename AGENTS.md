@@ -226,7 +226,7 @@ See [raw/processed/2026/example.md](../../raw/processed/2026/example.md) — sec
 ## Public corpus vs private or sensitive material
 
 - **`raw/`** may be **large, local-only, or gitignored**; CI and clones may not have every file. **Do not** treat missing `raw/` targets in validation as permission to weaken provenance in the wiki—keep stable paths, and run `validate_wiki.py --raw-pdf-links` when the full corpus is present.
-- **MkDocs** publishes **`wiki/`** as the public-facing site; **`docs/`** is the operator handbook. Paths under `raw/` in wiki markdown are **neutralized** in HTML builds so public readers do not get **broken navigable links** to files that are not shipped—see `docs/operations/raw-corpus-and-publishing.md`. **Obsidian** authors may still open `raw/` locally.
+- **MkDocs** publishes **`wiki/`** as the public-facing site; **`docs/`** is the operator handbook. Paths under `raw/` in wiki markdown are **neutralized** in HTML builds so public readers do not get **broken navigable links** to files that are not shipped—see `docs/operations/raw-corpus-and-publishing.md`. Wiki links to unpublished repository files (`AGENTS.md`, `docs/`, scripts, templates) are rewritten to **GitHub blob URLs** in the public HTML. **Obsidian** authors may still open `raw/` and repo-relative files locally.
 - **Secrets and operational security**: Do not commit **passwords, keys, hostnames, or internal IPs** into `wiki/` or `raw/` unless policy explicitly allows and rotation is understood. Prefer **placeholders** (`BROKER_LABEL`, `SITE_FARM`) in published pages and keep **site-specific truth** in **private** runbooks or encrypted stores outside the repo.
 
 ---
@@ -387,6 +387,7 @@ Optional YAML frontmatter is encouraged. Common fields:
 ## Relative links for Obsidian and MkDocs
 
 - Wiki links must work when opened as a folder vault in Obsidian **and** when processed by static analyzers.
+- Keep those links **repo-relative** in source markdown. The public MkDocs build rewrites unpublished repo files to GitHub blob URLs; do not replace local paths with Pages URLs in `wiki/`.
 - Avoid spaces in filenames; use `kebab-case.md`.
 - For assets, prefer `raw/assets/` or documented attachment paths in `docs/operations/obsidian.md`.
 
