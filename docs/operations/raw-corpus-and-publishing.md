@@ -33,6 +33,8 @@ uv run python scripts/validate_wiki.py --strict --raw-pdf-links
 
 Styling: `wiki/stylesheets/raw-source-refs.css`.
 
+The same hook rewrites links from `wiki/` to unpublished repository files (`AGENTS.md`, handbook `docs/`, scripts, templates) to GitHub blob/tree URLs. Those paths are valid in the clone and in Obsidian; they are not GitHub Pages routes.
+
 ## Obsidian workflow
 
 Keep authoring **normal markdown links** to `raw/` as today. They remain clickable in Obsidian when the files exist locally. The published site shows italic/help-styled text instead of a broken hyperlink.

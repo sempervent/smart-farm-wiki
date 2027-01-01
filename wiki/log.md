@@ -1096,3 +1096,12 @@ Append-only chronological record. New entries go at the **bottom**. Heading form
 
 - Removed repository-root process report from the published branch; wiki routing unchanged.
 - Rewrote [`index.md`](index.md) and [`analyses/static-build-privacy-disclosure-audit-2027-01.md`](analyses/static-build-privacy-disclosure-audit-2027-01.md) so public blurbs describe the publish boundary without internal process labels.
+
+---
+
+## [2027-01-01] lint | Public MkDocs links for unpublished repo files
+
+- `scripts/mkdocs_neutralize_raw_links.py` rewrites wiki links that resolve outside `wiki/` (and outside neutralized `raw/`) to GitHub blob/tree URLs for `sempervent/smart-farm-wiki`.
+- Obsidian and `validate_wiki.py` still see the original repo-relative markdown paths; `wiki/log.md` history is unchanged.
+- Public Pages no longer publishes parent-host or in-prefix 404s for `AGENTS.md`, `README.md`, handbook `docs/`, scripts, templates, and similar unpublished files.
+
