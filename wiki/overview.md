@@ -14,6 +14,13 @@ review_status: reviewed
 
 This vault is a **structured synthesis layer** on top of immutable **raw** sources. The agent’s job is to compound knowledge: entities, concepts, timelines, and analyses linked with stable paths and explicit provenance. **Purpose and voice** for *Smart Farm Wiki* are stated in [`concepts/smart-farm-wiki-mission-and-values.md`](concepts/smart-farm-wiki-mission-and-values.md).
 
+**Reader entry points (job-based, ≤2 hops to canonical pages)**
+
+| Lane | Start |
+|------|-------|
+| **All roles** — operations · infra · incident recovery · research · decisions | [`Reader entry points — Smart Farm Wiki`](topics/reader-entry-points-smart-farm-wiki.md) |
+| **Operator handbook** (not published on MkDocs) | `docs/index.md` at repo root |
+
 **Start here (pick one lane)**
 
 | Lane | First pages |

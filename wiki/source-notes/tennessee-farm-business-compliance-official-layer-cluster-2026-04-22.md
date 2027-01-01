@@ -73,3 +73,4 @@ confidence: high
 
 - [`Authoritative execution evidence cluster — East Tennessee`](authoritative-execution-evidence-cluster-east-tennessee.md) — parent index (tax/agritourism rows)
 - [`Inbox batch — Tennessee farm policy…`](inbox-batch-2026-04-18-tennessee-farm-lorawan-chirpstack-meshtastic-decentlab-halow.md) — broader TN policy + RF stack index
+- [`Tennessee farm business compliance — inbox batch (IRS EIN, SOS forms, BOI, labor) (2026-04-21)`](tennessee-farm-business-compliance-inbox-batch-2026-04-21.md) — earlier/rawer capture bundle; keep synthesis pages routed to this cluster note when possible.

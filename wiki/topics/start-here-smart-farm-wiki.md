@@ -13,7 +13,9 @@ confidence: high
 
 # Start here — Smart Farm Wiki
 
-**What this is**: A **markdown-first** knowledge base: **`raw/`** holds **immutable** sources; **`wiki/`** holds **syntheses** (entities, concepts, analyses, glossary). **`docs/`** (repo root) is the **operator handbook** for *how the repo works*, not farm domain knowledge.
+**What this is**: A **markdown-first** knowledge base: **`raw/`** holds **immutable** sources; **`wiki/`** holds **syntheses** (entities, concepts, analyses, glossary). **`docs/`** (repo root) is the **operator handbook** for *how the repo works*, not farm domain knowledge—the handbook is **not** built by MkDocs ([`docs/index.md`](../../docs/index.md)).
+
+**Job-based routing** (operations · infrastructure · incident recovery · research · decisions): [`Reader entry points — Smart Farm Wiki`](reader-entry-points-smart-farm-wiki.md).
 
 **Fast path** (pick one):
 
